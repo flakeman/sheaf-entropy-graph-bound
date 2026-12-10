@@ -1,0 +1,6 @@
+{"version": "1.3.0",
+ "packagesDir": ".lake/packages",
+ "packages": [],
+ "name": "«sheaf-entropy-graph-bound»",
+ "lakeDir": ".lake",
+ "fixedToolchain": false}

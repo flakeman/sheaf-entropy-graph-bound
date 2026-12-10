@@ -1,0 +1,9 @@
+name = "sheaf-entropy-graph-bound"
+version = "0.1.0"
+defaultTargets = ["Module", "Challenge"]
+
+[[lean_lib]]
+name = "Module"
+
+[[lean_lib]]
+name = "Challenge"
