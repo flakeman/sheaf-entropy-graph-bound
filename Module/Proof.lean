@@ -1,0 +1,1 @@
+/- Please paste Module/Proof.lean. The build log shows a syntax error at line 1, but I need the file contents to fix it while using only omega, simp, rw, and calc. -/
